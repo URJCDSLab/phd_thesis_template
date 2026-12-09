@@ -55,9 +55,13 @@ src/*.so
 src/*.dll
 
 
-# Quarto files
+# Quarto internal files
 
 .quarto
 
 /.quarto/
 **/*.quarto_ipynb
+
+# Posit internal files
+
+.posit
