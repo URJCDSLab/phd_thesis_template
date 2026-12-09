@@ -1,0 +1,48 @@
+# Foreword {.unnumbered}
+
+
+## About the Thesis
+
+## About the author
+
+Emilio López Cano is tenured professor at Rey Juan Carlos University ...
+
+## Conventions
+
+## Credits
+
+```{r}
+#| include: false
+
+## Packages used throughout the book
+
+library(quarto)
+library(rmarkdown)
+library(knitr)
+library(tidyverse)
+library(testthat)
+library(devtools)
+
+library(grid)
+library(gridExtra)
+
+# automatically create a bib database for R packages
+write_bib(c(
+  .packages(), 
+  'base',
+  'knitr', 
+  'rmarkdown'
+), 'refs/packages.bib')
+```
+
+TBC: Python flavour for citing libraries
+
+## Session information
+
+
+```{r}
+sessionInfo()
+```
+
+
+TBC: Python session

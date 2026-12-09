@@ -1,0 +1,42 @@
+project:
+  type: book
+  output-dir: docs
+  render:
+    - "*.qmd"
+    - "!_slides/"
+
+book:
+  title: "The Title of my PhD Thesis"
+  author: "It's me!"
+  date: "2026-12-10"
+  downloads: [pdf]
+  chapters:
+    - index.qmd
+    - part: parts/I_part1.qmd
+      chapters:
+        - chapters/01_chapter1.qmd
+  appendices:
+    - appendices/a_glossary.qmd
+    - backmatter/references.qmd
+  page-footer: "© 2026 Author (content). Emilio López Cano (Quarto template)."
+  
+
+bibliography: [refs/references.bib, refs/packages.bib]
+csl: refs/apa-annotated-bibliography.csl
+
+lang: es
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles/styles.css
+  pdf:
+    documentclass: scrreprt
+
+comments:
+  hypothesis: true
+
+
+

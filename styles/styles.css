@@ -1,0 +1,12 @@
+blockquote > p:last-child {
+  text-align: right;
+  font-style: italic;
+   padding-left: 200px
+}
+blockquote > p {
+   padding-left: 50px
+}
+blockquote > p:first-child {
+  text-align: inherit;
+   padding-left: 50px
+}
