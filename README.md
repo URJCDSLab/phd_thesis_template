@@ -1,6 +1,6 @@
 # PhD thesis template
 
-This repository is an opinionated template for writing a PhD Thesis. It has been created by Emilio López Cano (@emilopezcano). Please send comments to improve the template to emilio@urjc.es, or just file an issue in the repository.
+This repository is an opinionated template for writing a PhD Thesis. It has been created by Emilio López Cano (@emilopezcano). Please send comments to improve the template to emilio.lopez@urjc.es, or just file an issue in the repository.
 
 This README, and the repository itself, is work in progress. The following are, for the moment, just notes of the author while building the template.
 
