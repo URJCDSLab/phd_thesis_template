@@ -21,6 +21,8 @@ Programming languages: also looking for best approach: now "merging" R and Pytho
 
 ## Structure
 
+NOTE: Check how to include list of figures and tables. For the moment, with LaTeX commands in acronyms.qmd for the pdf.
+
 ### Mandatory files and folders
 
 * 📄 `_quarto.yml`: Contains the metadata of the quarto project.

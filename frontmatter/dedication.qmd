@@ -1,0 +1,7 @@
+# Dedication {.unnumbered}
+
+:::{.callout-note}
+This is optional. Note that this will stand forever, be sure of your decision 😉
+:::
+
+Dedicate your work to whoever you want ...

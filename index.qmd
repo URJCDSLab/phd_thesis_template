@@ -3,6 +3,8 @@
 
 ## About the Thesis
 
+This template encourages the use of reproducible research techniques U[@knuth84]. Importantly, through the use of environments, embedded code, and access to data (either in the own repository or in other data repositories).
+
 ## About the author
 
 Emilio López Cano is tenured professor at Rey Juan Carlos University ...
@@ -37,12 +39,3 @@ write_bib(c(
 
 TBC: Python flavour for citing libraries
 
-## Session information
-
-
-```{r}
-sessionInfo()
-```
-
-
-TBC: Python session

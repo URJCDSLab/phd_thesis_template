@@ -1,3 +1,29 @@
 # Chapter 1 title
 
 contents ...
+
+
+
+Table example, see @tbl-example.
+
+```{r}
+#| echo: false
+#| label: tbl-example
+#| tbl-cap: "Table example caption"
+
+iris |> head() |> knitr::kable()
+```
+
+Figure example, see @fig-example.
+
+
+```{r}
+#| echo: false
+#| label: fig-example
+#| fig-cap: "Figure example caption"
+library(ggplot2)
+iris |> 
+    ggplot(aes(x = Petal.Length, y = Petal.Width, col = Species)) +
+    geom_point() +
+    theme_bw()
+```

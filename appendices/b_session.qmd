@@ -1,0 +1,9 @@
+## Session information
+
+
+```{r}
+sessionInfo()
+```
+
+
+TBC: Python session

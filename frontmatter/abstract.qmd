@@ -1,0 +1,8 @@
+
+# Abstract {.unnumbered}
+
+:::{.callout-tip}
+You can write drafts and initial versions of the abstract, but **review it carefully** after finishing everything else. 
+:::
+
+Write your abstract here ...

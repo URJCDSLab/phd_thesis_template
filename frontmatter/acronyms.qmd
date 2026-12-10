@@ -1,0 +1,9 @@
+# List of Acronyms {.unnumbered}
+
+* **ANN**: Artificial Neural Networks. 
+
+* **CART**: Classification and Regression Trees.
+
+
+\listoftables
+\listoffigures

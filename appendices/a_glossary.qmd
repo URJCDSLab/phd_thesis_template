@@ -1,13 +1,7 @@
-## List of relevant acronyms
+## Glossary
 
-### DMO {#dmo}
+:::{.callout-tip}
+Include here the definitions of relevant terms.
+:::
 
-Destination Management Organizations
-
-
-## Machine Learning models
-
-* **ANN**: Artificial Neural Networks. 
-
-* **CART**: Classification and Regression Trees.
 
